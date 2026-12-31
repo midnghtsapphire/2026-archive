@@ -1,0 +1,3069 @@
+{
+  "generatedAt": "2026-12-31T04:23:07+00:00",
+  "year": 2026,
+  "user": "midnghtsapphire",
+  "profileUrl": "https://github.com/midnghtsapphire",
+  "totals": {
+    "contributions": 22930,
+    "publicCommits": 1943,
+    "privateContributionsAggregate": 20313,
+    "issues": 286,
+    "pullRequests": 220,
+    "reviews": 138,
+    "repositoriesCreatedContributions": 30,
+    "publicRepos": 233,
+    "publicReposOriginal": 185,
+    "publicReposForks": 48,
+    "publicReposCreatedInYear": 221,
+    "publicOriginalReposCreatedInYear": 173,
+    "activeDays": 306,
+    "daysInYear": 365,
+    "longestStreak": 75,
+    "longestStreakSpan": [
+      "2026-06-12",
+      "2026-08-25"
+    ],
+    "stars": 32
+  },
+  "calendar": [
+    {
+      "date": "2026-01-01",
+      "count": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 0
+    },
+    {
+      "date": "2026-01-04",
+      "count": 0
+    },
+    {
+      "date": "2026-01-05",
+      "count": 0
+    },
+    {
+      "date": "2026-01-06",
+      "count": 0
+    },
+    {
+      "date": "2026-01-07",
+      "count": 0
+    },
+    {
+      "date": "2026-01-08",
+      "count": 1
+    },
+    {
+      "date": "2026-01-09",
+      "count": 0
+    },
+    {
+      "date": "2026-01-10",
+      "count": 0
+    },
+    {
+      "date": "2026-01-11",
+      "count": 0
+    },
+    {
+      "date": "2026-01-12",
+      "count": 0
+    },
+    {
+      "date": "2026-01-13",
+      "count": 1
+    },
+    {
+      "date": "2026-01-14",
+      "count": 4
+    },
+    {
+      "date": "2026-01-15",
+      "count": 13
+    },
+    {
+      "date": "2026-01-16",
+      "count": 0
+    },
+    {
+      "date": "2026-01-17",
+      "count": 0
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 0
+    },
+    {
+      "date": "2026-01-20",
+      "count": 0
+    },
+    {
+      "date": "2026-01-21",
+      "count": 1
+    },
+    {
+      "date": "2026-01-22",
+      "count": 5
+    },
+    {
+      "date": "2026-01-23",
+      "count": 10
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 2
+    },
+    {
+      "date": "2026-01-26",
+      "count": 0
+    },
+    {
+      "date": "2026-01-27",
+      "count": 1
+    },
+    {
+      "date": "2026-01-28",
+      "count": 21
+    },
+    {
+      "date": "2026-01-29",
+      "count": 8
+    },
+    {
+      "date": "2026-01-30",
+      "count": 9
+    },
+    {
+      "date": "2026-01-31",
+      "count": 0
+    },
+    {
+      "date": "2026-02-01",
+      "count": 0
+    },
+    {
+      "date": "2026-02-02",
+      "count": 13
+    },
+    {
+      "date": "2026-02-03",
+      "count": 2
+    },
+    {
+      "date": "2026-02-04",
+      "count": 0
+    },
+    {
+      "date": "2026-02-05",
+      "count": 2
+    },
+    {
+      "date": "2026-02-06",
+      "count": 51
+    },
+    {
+      "date": "2026-02-07",
+      "count": 23
+    },
+    {
+      "date": "2026-02-08",
+      "count": 0
+    },
+    {
+      "date": "2026-02-09",
+      "count": 0
+    },
+    {
+      "date": "2026-02-10",
+      "count": 0
+    },
+    {
+      "date": "2026-02-11",
+      "count": 0
+    },
+    {
+      "date": "2026-02-12",
+      "count": 0
+    },
+    {
+      "date": "2026-02-13",
+      "count": 4
+    },
+    {
+      "date": "2026-02-14",
+      "count": 14
+    },
+    {
+      "date": "2026-02-15",
+      "count": 38
+    },
+    {
+      "date": "2026-02-16",
+      "count": 40
+    },
+    {
+      "date": "2026-02-17",
+      "count": 1
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 29
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 0
+    },
+    {
+      "date": "2026-02-25",
+      "count": 300
+    },
+    {
+      "date": "2026-02-26",
+      "count": 2
+    },
+    {
+      "date": "2026-02-27",
+      "count": 11
+    },
+    {
+      "date": "2026-02-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "count": 11
+    },
+    {
+      "date": "2026-03-02",
+      "count": 14
+    },
+    {
+      "date": "2026-03-03",
+      "count": 2
+    },
+    {
+      "date": "2026-03-04",
+      "count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "count": 228
+    },
+    {
+      "date": "2026-03-06",
+      "count": 0
+    },
+    {
+      "date": "2026-03-07",
+      "count": 12
+    },
+    {
+      "date": "2026-03-08",
+      "count": 1
+    },
+    {
+      "date": "2026-03-09",
+      "count": 7
+    },
+    {
+      "date": "2026-03-10",
+      "count": 9
+    },
+    {
+      "date": "2026-03-11",
+      "count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "count": 0
+    },
+    {
+      "date": "2026-03-14",
+      "count": 50
+    },
+    {
+      "date": "2026-03-15",
+      "count": 18
+    },
+    {
+      "date": "2026-03-16",
+      "count": 30
+    },
+    {
+      "date": "2026-03-17",
+      "count": 5
+    },
+    {
+      "date": "2026-03-18",
+      "count": 5
+    },
+    {
+      "date": "2026-03-19",
+      "count": 5
+    },
+    {
+      "date": "2026-03-20",
+      "count": 20
+    },
+    {
+      "date": "2026-03-21",
+      "count": 1
+    },
+    {
+      "date": "2026-03-22",
+      "count": 2
+    },
+    {
+      "date": "2026-03-23",
+      "count": 1
+    },
+    {
+      "date": "2026-03-24",
+      "count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "count": 3
+    },
+    {
+      "date": "2026-03-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "count": 51
+    },
+    {
+      "date": "2026-04-02",
+      "count": 2
+    },
+    {
+      "date": "2026-04-03",
+      "count": 85
+    },
+    {
+      "date": "2026-04-04",
+      "count": 34
+    },
+    {
+      "date": "2026-04-05",
+      "count": 71
+    },
+    {
+      "date": "2026-04-06",
+      "count": 91
+    },
+    {
+      "date": "2026-04-07",
+      "count": 96
+    },
+    {
+      "date": "2026-04-08",
+      "count": 830
+    },
+    {
+      "date": "2026-04-09",
+      "count": 4
+    },
+    {
+      "date": "2026-04-10",
+      "count": 30
+    },
+    {
+      "date": "2026-04-11",
+      "count": 50
+    },
+    {
+      "date": "2026-04-12",
+      "count": 109
+    },
+    {
+      "date": "2026-04-13",
+      "count": 80
+    },
+    {
+      "date": "2026-04-14",
+      "count": 116
+    },
+    {
+      "date": "2026-04-15",
+      "count": 198
+    },
+    {
+      "date": "2026-04-16",
+      "count": 45
+    },
+    {
+      "date": "2026-04-17",
+      "count": 36
+    },
+    {
+      "date": "2026-04-18",
+      "count": 58
+    },
+    {
+      "date": "2026-04-19",
+      "count": 226
+    },
+    {
+      "date": "2026-04-20",
+      "count": 306
+    },
+    {
+      "date": "2026-04-21",
+      "count": 17
+    },
+    {
+      "date": "2026-04-22",
+      "count": 14
+    },
+    {
+      "date": "2026-04-23",
+      "count": 158
+    },
+    {
+      "date": "2026-04-24",
+      "count": 67
+    },
+    {
+      "date": "2026-04-25",
+      "count": 147
+    },
+    {
+      "date": "2026-04-26",
+      "count": 146
+    },
+    {
+      "date": "2026-04-27",
+      "count": 102
+    },
+    {
+      "date": "2026-04-28",
+      "count": 78
+    },
+    {
+      "date": "2026-04-29",
+      "count": 121
+    },
+    {
+      "date": "2026-04-30",
+      "count": 235
+    },
+    {
+      "date": "2026-05-01",
+      "count": 146
+    },
+    {
+      "date": "2026-05-02",
+      "count": 221
+    },
+    {
+      "date": "2026-05-03",
+      "count": 52
+    },
+    {
+      "date": "2026-05-04",
+      "count": 5
+    },
+    {
+      "date": "2026-05-05",
+      "count": 21
+    },
+    {
+      "date": "2026-05-06",
+      "count": 67
+    },
+    {
+      "date": "2026-05-07",
+      "count": 67
+    },
+    {
+      "date": "2026-05-08",
+      "count": 0
+    },
+    {
+      "date": "2026-05-09",
+      "count": 0
+    },
+    {
+      "date": "2026-05-10",
+      "count": 0
+    },
+    {
+      "date": "2026-05-11",
+      "count": 1
+    },
+    {
+      "date": "2026-05-12",
+      "count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "count": 43
+    },
+    {
+      "date": "2026-05-16",
+      "count": 70
+    },
+    {
+      "date": "2026-05-17",
+      "count": 17
+    },
+    {
+      "date": "2026-05-18",
+      "count": 146
+    },
+    {
+      "date": "2026-05-19",
+      "count": 19
+    },
+    {
+      "date": "2026-05-20",
+      "count": 48
+    },
+    {
+      "date": "2026-05-21",
+      "count": 137
+    },
+    {
+      "date": "2026-05-22",
+      "count": 116
+    },
+    {
+      "date": "2026-05-23",
+      "count": 126
+    },
+    {
+      "date": "2026-05-24",
+      "count": 76
+    },
+    {
+      "date": "2026-05-25",
+      "count": 19
+    },
+    {
+      "date": "2026-05-26",
+      "count": 18
+    },
+    {
+      "date": "2026-05-27",
+      "count": 39
+    },
+    {
+      "date": "2026-05-28",
+      "count": 48
+    },
+    {
+      "date": "2026-05-29",
+      "count": 39
+    },
+    {
+      "date": "2026-05-30",
+      "count": 30
+    },
+    {
+      "date": "2026-05-31",
+      "count": 8
+    },
+    {
+      "date": "2026-06-01",
+      "count": 46
+    },
+    {
+      "date": "2026-06-02",
+      "count": 24
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 2
+    },
+    {
+      "date": "2026-06-06",
+      "count": 2
+    },
+    {
+      "date": "2026-06-07",
+      "count": 7
+    },
+    {
+      "date": "2026-06-08",
+      "count": 14
+    },
+    {
+      "date": "2026-06-09",
+      "count": 48
+    },
+    {
+      "date": "2026-06-10",
+      "count": 17
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0
+    },
+    {
+      "date": "2026-06-12",
+      "count": 16
+    },
+    {
+      "date": "2026-06-13",
+      "count": 33
+    },
+    {
+      "date": "2026-06-14",
+      "count": 41
+    },
+    {
+      "date": "2026-06-15",
+      "count": 37
+    },
+    {
+      "date": "2026-06-16",
+      "count": 2
+    },
+    {
+      "date": "2026-06-17",
+      "count": 14
+    },
+    {
+      "date": "2026-06-18",
+      "count": 5
+    },
+    {
+      "date": "2026-06-19",
+      "count": 5
+    },
+    {
+      "date": "2026-06-20",
+      "count": 31
+    },
+    {
+      "date": "2026-06-21",
+      "count": 1
+    },
+    {
+      "date": "2026-06-22",
+      "count": 22
+    },
+    {
+      "date": "2026-06-23",
+      "count": 7
+    },
+    {
+      "date": "2026-06-24",
+      "count": 10
+    },
+    {
+      "date": "2026-06-25",
+      "count": 86
+    },
+    {
+      "date": "2026-06-26",
+      "count": 118
+    },
+    {
+      "date": "2026-06-27",
+      "count": 226
+    },
+    {
+      "date": "2026-06-28",
+      "count": 84
+    },
+    {
+      "date": "2026-06-29",
+      "count": 241
+    },
+    {
+      "date": "2026-06-30",
+      "count": 73
+    },
+    {
+      "date": "2026-07-01",
+      "count": 128
+    },
+    {
+      "date": "2026-07-02",
+      "count": 210
+    },
+    {
+      "date": "2026-07-03",
+      "count": 394
+    },
+    {
+      "date": "2026-07-04",
+      "count": 165
+    },
+    {
+      "date": "2026-07-05",
+      "count": 236
+    },
+    {
+      "date": "2026-07-06",
+      "count": 181
+    },
+    {
+      "date": "2026-07-07",
+      "count": 290
+    },
+    {
+      "date": "2026-07-08",
+      "count": 190
+    },
+    {
+      "date": "2026-07-09",
+      "count": 159
+    },
+    {
+      "date": "2026-07-10",
+      "count": 166
+    },
+    {
+      "date": "2026-07-11",
+      "count": 247
+    },
+    {
+      "date": "2026-07-12",
+      "count": 222
+    },
+    {
+      "date": "2026-07-13",
+      "count": 498
+    },
+    {
+      "date": "2026-07-14",
+      "count": 237
+    },
+    {
+      "date": "2026-07-15",
+      "count": 314
+    },
+    {
+      "date": "2026-07-16",
+      "count": 72
+    },
+    {
+      "date": "2026-07-17",
+      "count": 58
+    },
+    {
+      "date": "2026-07-18",
+      "count": 62
+    },
+    {
+      "date": "2026-07-19",
+      "count": 60
+    },
+    {
+      "date": "2026-07-20",
+      "count": 101
+    },
+    {
+      "date": "2026-07-21",
+      "count": 54
+    },
+    {
+      "date": "2026-07-22",
+      "count": 202
+    },
+    {
+      "date": "2026-07-23",
+      "count": 186
+    },
+    {
+      "date": "2026-07-24",
+      "count": 45
+    },
+    {
+      "date": "2026-07-25",
+      "count": 78
+    },
+    {
+      "date": "2026-07-26",
+      "count": 51
+    },
+    {
+      "date": "2026-07-27",
+      "count": 55
+    },
+    {
+      "date": "2026-07-28",
+      "count": 48
+    },
+    {
+      "date": "2026-07-29",
+      "count": 37
+    },
+    {
+      "date": "2026-07-30",
+      "count": 53
+    },
+    {
+      "date": "2026-07-31",
+      "count": 61
+    },
+    {
+      "date": "2026-08-01",
+      "count": 150
+    },
+    {
+      "date": "2026-08-02",
+      "count": 132
+    },
+    {
+      "date": "2026-08-03",
+      "count": 106
+    },
+    {
+      "date": "2026-08-04",
+      "count": 91
+    },
+    {
+      "date": "2026-08-05",
+      "count": 233
+    },
+    {
+      "date": "2026-08-06",
+      "count": 70
+    },
+    {
+      "date": "2026-08-07",
+      "count": 144
+    },
+    {
+      "date": "2026-08-08",
+      "count": 407
+    },
+    {
+      "date": "2026-08-09",
+      "count": 256
+    },
+    {
+      "date": "2026-08-10",
+      "count": 224
+    },
+    {
+      "date": "2026-08-11",
+      "count": 363
+    },
+    {
+      "date": "2026-08-12",
+      "count": 315
+    },
+    {
+      "date": "2026-08-13",
+      "count": 170
+    },
+    {
+      "date": "2026-08-14",
+      "count": 178
+    },
+    {
+      "date": "2026-08-15",
+      "count": 269
+    },
+    {
+      "date": "2026-08-16",
+      "count": 289
+    },
+    {
+      "date": "2026-08-17",
+      "count": 370
+    },
+    {
+      "date": "2026-08-18",
+      "count": 256
+    },
+    {
+      "date": "2026-08-19",
+      "count": 197
+    },
+    {
+      "date": "2026-08-20",
+      "count": 275
+    },
+    {
+      "date": "2026-08-21",
+      "count": 57
+    },
+    {
+      "date": "2026-08-22",
+      "count": 43
+    },
+    {
+      "date": "2026-08-23",
+      "count": 2
+    },
+    {
+      "date": "2026-08-24",
+      "count": 114
+    },
+    {
+      "date": "2026-08-25",
+      "count": 13
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "count": 20
+    },
+    {
+      "date": "2026-08-28",
+      "count": 3
+    },
+    {
+      "date": "2026-08-29",
+      "count": 1
+    },
+    {
+      "date": "2026-08-30",
+      "count": 3
+    },
+    {
+      "date": "2026-08-31",
+      "count": 1
+    },
+    {
+      "date": "2026-09-01",
+      "count": 1
+    },
+    {
+      "date": "2026-09-02",
+      "count": 1
+    },
+    {
+      "date": "2026-09-03",
+      "count": 1
+    },
+    {
+      "date": "2026-09-04",
+      "count": 1
+    },
+    {
+      "date": "2026-09-05",
+      "count": 1
+    },
+    {
+      "date": "2026-09-06",
+      "count": 1
+    },
+    {
+      "date": "2026-09-07",
+      "count": 1
+    },
+    {
+      "date": "2026-09-08",
+      "count": 1
+    },
+    {
+      "date": "2026-09-09",
+      "count": 1
+    },
+    {
+      "date": "2026-09-10",
+      "count": 2
+    },
+    {
+      "date": "2026-09-11",
+      "count": 1
+    },
+    {
+      "date": "2026-09-12",
+      "count": 2
+    },
+    {
+      "date": "2026-09-13",
+      "count": 3
+    },
+    {
+      "date": "2026-09-14",
+      "count": 1
+    },
+    {
+      "date": "2026-09-15",
+      "count": 2
+    },
+    {
+      "date": "2026-09-16",
+      "count": 2
+    },
+    {
+      "date": "2026-09-17",
+      "count": 2
+    },
+    {
+      "date": "2026-09-18",
+      "count": 2
+    },
+    {
+      "date": "2026-09-19",
+      "count": 1
+    },
+    {
+      "date": "2026-09-20",
+      "count": 1
+    },
+    {
+      "date": "2026-09-21",
+      "count": 2
+    },
+    {
+      "date": "2026-09-22",
+      "count": 2
+    },
+    {
+      "date": "2026-09-23",
+      "count": 1
+    },
+    {
+      "date": "2026-09-24",
+      "count": 3
+    },
+    {
+      "date": "2026-09-25",
+      "count": 3
+    },
+    {
+      "date": "2026-09-26",
+      "count": 1
+    },
+    {
+      "date": "2026-09-27",
+      "count": 21
+    },
+    {
+      "date": "2026-09-28",
+      "count": 2
+    },
+    {
+      "date": "2026-09-29",
+      "count": 2
+    },
+    {
+      "date": "2026-09-30",
+      "count": 2
+    },
+    {
+      "date": "2026-10-01",
+      "count": 3
+    },
+    {
+      "date": "2026-10-02",
+      "count": 9
+    },
+    {
+      "date": "2026-10-03",
+      "count": 1
+    },
+    {
+      "date": "2026-10-04",
+      "count": 1
+    },
+    {
+      "date": "2026-10-05",
+      "count": 2
+    },
+    {
+      "date": "2026-10-06",
+      "count": 2
+    },
+    {
+      "date": "2026-10-07",
+      "count": 1
+    },
+    {
+      "date": "2026-10-08",
+      "count": 1
+    },
+    {
+      "date": "2026-10-09",
+      "count": 9
+    },
+    {
+      "date": "2026-10-10",
+      "count": 1
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 5
+    },
+    {
+      "date": "2026-10-13",
+      "count": 2
+    },
+    {
+      "date": "2026-10-14",
+      "count": 2
+    },
+    {
+      "date": "2026-10-15",
+      "count": 9
+    },
+    {
+      "date": "2026-10-16",
+      "count": 138
+    },
+    {
+      "date": "2026-10-17",
+      "count": 4
+    },
+    {
+      "date": "2026-10-18",
+      "count": 63
+    },
+    {
+      "date": "2026-10-19",
+      "count": 1
+    },
+    {
+      "date": "2026-10-20",
+      "count": 2
+    },
+    {
+      "date": "2026-10-21",
+      "count": 18
+    },
+    {
+      "date": "2026-10-22",
+      "count": 3
+    },
+    {
+      "date": "2026-10-23",
+      "count": 5
+    },
+    {
+      "date": "2026-10-24",
+      "count": 16
+    },
+    {
+      "date": "2026-10-25",
+      "count": 27
+    },
+    {
+      "date": "2026-10-26",
+      "count": 25
+    },
+    {
+      "date": "2026-10-27",
+      "count": 11
+    },
+    {
+      "date": "2026-10-28",
+      "count": 26
+    },
+    {
+      "date": "2026-10-29",
+      "count": 46
+    },
+    {
+      "date": "2026-10-30",
+      "count": 129
+    },
+    {
+      "date": "2026-10-31",
+      "count": 167
+    },
+    {
+      "date": "2026-11-01",
+      "count": 95
+    },
+    {
+      "date": "2026-11-02",
+      "count": 167
+    },
+    {
+      "date": "2026-11-03",
+      "count": 80
+    },
+    {
+      "date": "2026-11-04",
+      "count": 357
+    },
+    {
+      "date": "2026-11-05",
+      "count": 298
+    },
+    {
+      "date": "2026-11-06",
+      "count": 101
+    },
+    {
+      "date": "2026-11-07",
+      "count": 76
+    },
+    {
+      "date": "2026-11-08",
+      "count": 28
+    },
+    {
+      "date": "2026-11-09",
+      "count": 61
+    },
+    {
+      "date": "2026-11-10",
+      "count": 118
+    },
+    {
+      "date": "2026-11-11",
+      "count": 106
+    },
+    {
+      "date": "2026-11-12",
+      "count": 110
+    },
+    {
+      "date": "2026-11-13",
+      "count": 35
+    },
+    {
+      "date": "2026-11-14",
+      "count": 162
+    },
+    {
+      "date": "2026-11-15",
+      "count": 216
+    },
+    {
+      "date": "2026-11-16",
+      "count": 30
+    },
+    {
+      "date": "2026-11-17",
+      "count": 2
+    },
+    {
+      "date": "2026-11-18",
+      "count": 0
+    },
+    {
+      "date": "2026-11-19",
+      "count": 223
+    },
+    {
+      "date": "2026-11-20",
+      "count": 64
+    },
+    {
+      "date": "2026-11-21",
+      "count": 139
+    },
+    {
+      "date": "2026-11-22",
+      "count": 341
+    },
+    {
+      "date": "2026-11-23",
+      "count": 4
+    },
+    {
+      "date": "2026-11-24",
+      "count": 63
+    },
+    {
+      "date": "2026-11-25",
+      "count": 0
+    },
+    {
+      "date": "2026-11-26",
+      "count": 205
+    },
+    {
+      "date": "2026-11-27",
+      "count": 8
+    },
+    {
+      "date": "2026-11-28",
+      "count": 387
+    },
+    {
+      "date": "2026-11-29",
+      "count": 4
+    },
+    {
+      "date": "2026-11-30",
+      "count": 60
+    },
+    {
+      "date": "2026-12-01",
+      "count": 98
+    },
+    {
+      "date": "2026-12-02",
+      "count": 145
+    },
+    {
+      "date": "2026-12-03",
+      "count": 96
+    },
+    {
+      "date": "2026-12-04",
+      "count": 12
+    },
+    {
+      "date": "2026-12-05",
+      "count": 121
+    },
+    {
+      "date": "2026-12-06",
+      "count": 120
+    },
+    {
+      "date": "2026-12-07",
+      "count": 4
+    },
+    {
+      "date": "2026-12-08",
+      "count": 4
+    },
+    {
+      "date": "2026-12-09",
+      "count": 6
+    },
+    {
+      "date": "2026-12-10",
+      "count": 82
+    },
+    {
+      "date": "2026-12-11",
+      "count": 111
+    },
+    {
+      "date": "2026-12-12",
+      "count": 31
+    },
+    {
+      "date": "2026-12-13",
+      "count": 20
+    },
+    {
+      "date": "2026-12-14",
+      "count": 106
+    },
+    {
+      "date": "2026-12-15",
+      "count": 51
+    },
+    {
+      "date": "2026-12-16",
+      "count": 35
+    },
+    {
+      "date": "2026-12-17",
+      "count": 37
+    },
+    {
+      "date": "2026-12-18",
+      "count": 47
+    },
+    {
+      "date": "2026-12-19",
+      "count": 30
+    },
+    {
+      "date": "2026-12-20",
+      "count": 45
+    },
+    {
+      "date": "2026-12-21",
+      "count": 68
+    },
+    {
+      "date": "2026-12-22",
+      "count": 23
+    },
+    {
+      "date": "2026-12-23",
+      "count": 4
+    },
+    {
+      "date": "2026-12-24",
+      "count": 14
+    },
+    {
+      "date": "2026-12-25",
+      "count": 14
+    },
+    {
+      "date": "2026-12-26",
+      "count": 19
+    },
+    {
+      "date": "2026-12-27",
+      "count": 18
+    },
+    {
+      "date": "2026-12-28",
+      "count": 55
+    },
+    {
+      "date": "2026-12-29",
+      "count": 72
+    },
+    {
+      "date": "2026-12-30",
+      "count": 70
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
+    }
+  ],
+  "months": [
+    {
+      "month": "2026-01",
+      "name": "January",
+      "contributions": 76,
+      "publicCommits": 68,
+      "publicReposCreated": 14,
+      "publicReposCreatedOriginal": 14,
+      "activePublicRepos": 12,
+      "activeDays": 12
+    },
+    {
+      "month": "2026-02",
+      "name": "February",
+      "contributions": 530,
+      "publicCommits": 392,
+      "publicReposCreated": 124,
+      "publicReposCreatedOriginal": 109,
+      "activePublicRepos": 100,
+      "activeDays": 14
+    },
+    {
+      "month": "2026-03",
+      "name": "March",
+      "contributions": 424,
+      "publicCommits": 218,
+      "publicReposCreated": 2,
+      "publicReposCreatedOriginal": 0,
+      "activePublicRepos": 100,
+      "activeDays": 19
+    },
+    {
+      "month": "2026-04",
+      "name": "April",
+      "contributions": 3603,
+      "publicCommits": 199,
+      "publicReposCreated": 9,
+      "publicReposCreatedOriginal": 3,
+      "activePublicRepos": 17,
+      "activeDays": 30
+    },
+    {
+      "month": "2026-05",
+      "name": "May",
+      "contributions": 1579,
+      "publicCommits": 259,
+      "publicReposCreated": 4,
+      "publicReposCreatedOriginal": 3,
+      "activePublicRepos": 41,
+      "activeDays": 25
+    },
+    {
+      "month": "2026-06",
+      "name": "June",
+      "contributions": 1212,
+      "publicCommits": 17,
+      "publicReposCreated": 8,
+      "publicReposCreatedOriginal": 3,
+      "activePublicRepos": 5,
+      "activeDays": 27
+    },
+    {
+      "month": "2026-07",
+      "name": "July",
+      "contributions": 4860,
+      "publicCommits": 15,
+      "publicReposCreated": 6,
+      "publicReposCreatedOriginal": 1,
+      "activePublicRepos": 6,
+      "activeDays": 31
+    },
+    {
+      "month": "2026-08",
+      "name": "August",
+      "contributions": 4752,
+      "publicCommits": 64,
+      "publicReposCreated": 13,
+      "publicReposCreatedOriginal": 8,
+      "activePublicRepos": 14,
+      "activeDays": 30
+    },
+    {
+      "month": "2026-09",
+      "name": "September",
+      "contributions": 67,
+      "publicCommits": 13,
+      "publicReposCreated": 1,
+      "publicReposCreatedOriginal": 1,
+      "activePublicRepos": 2,
+      "activeDays": 30
+    },
+    {
+      "month": "2026-10",
+      "name": "October",
+      "contributions": 729,
+      "publicCommits": 80,
+      "publicReposCreated": 5,
+      "publicReposCreatedOriginal": 3,
+      "activePublicRepos": 11,
+      "activeDays": 30
+    },
+    {
+      "month": "2026-11",
+      "name": "November",
+      "contributions": 3540,
+      "publicCommits": 311,
+      "publicReposCreated": 19,
+      "publicReposCreatedOriginal": 17,
+      "activePublicRepos": 45,
+      "activeDays": 28
+    },
+    {
+      "month": "2026-12",
+      "name": "December",
+      "contributions": 1558,
+      "publicCommits": 228,
+      "publicReposCreated": 16,
+      "publicReposCreatedOriginal": 11,
+      "activePublicRepos": 28,
+      "activeDays": 30
+    }
+  ],
+  "languages": [
+    {
+      "name": "HTML",
+      "bytes": 87551932,
+      "share": 68.5,
+      "reposPrimary": 11
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 28232565,
+      "share": 22.1,
+      "reposPrimary": 65
+    },
+    {
+      "name": "Python",
+      "bytes": 7620356,
+      "share": 6.0,
+      "reposPrimary": 36
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 3344348,
+      "share": 2.6,
+      "reposPrimary": 13
+    },
+    {
+      "name": "CSS",
+      "bytes": 707638,
+      "share": 0.6,
+      "reposPrimary": 0
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 243070,
+      "share": 0.2,
+      "reposPrimary": 0
+    },
+    {
+      "name": "Shell",
+      "bytes": 111093,
+      "share": 0.1,
+      "reposPrimary": 3
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 32781,
+      "share": 0.0,
+      "reposPrimary": 20
+    },
+    {
+      "name": "Mermaid",
+      "bytes": 5174,
+      "share": 0.0,
+      "reposPrimary": 0
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 3983,
+      "share": 0.0,
+      "reposPrimary": 0
+    }
+  ],
+  "primaryLanguages": [
+    {
+      "name": "TypeScript",
+      "repos": 65
+    },
+    {
+      "name": "Python",
+      "repos": 36
+    },
+    {
+      "name": "Dockerfile",
+      "repos": 20
+    },
+    {
+      "name": "JavaScript",
+      "repos": 13
+    },
+    {
+      "name": "HTML",
+      "repos": 11
+    },
+    {
+      "name": "Shell",
+      "repos": 3
+    }
+  ],
+  "topProjects": [
+    {
+      "name": "reese-reviews",
+      "url": "https://github.com/midnghtsapphire/reese-reviews",
+      "commits": 231,
+      "created": "2026-02-09",
+      "language": "TypeScript",
+      "stars": 1,
+      "note": "Reese Reviews Everything: a place for reviews, published after they are checked."
+    },
+    {
+      "name": "neurooz",
+      "url": "https://github.com/midnghtsapphire/neurooz",
+      "commits": 125,
+      "created": "2026-01-08",
+      "language": "TypeScript",
+      "stars": 2,
+      "note": "Neurooz: an AI productivity and money helper designed for ADHD brains."
+    },
+    {
+      "name": "revvel-metal-findings",
+      "url": "https://github.com/midnghtsapphire/revvel-metal-findings",
+      "commits": 113,
+      "created": "2026-08-22",
+      "language": null,
+      "stars": 1,
+      "note": "Research notes on near-metal architecture and deterministic AI."
+    },
+    {
+      "name": "oaudrey-pages",
+      "url": "https://github.com/midnghtsapphire/oaudrey-pages",
+      "commits": 98,
+      "created": "2026-11-12",
+      "language": "HTML",
+      "stars": 0,
+      "note": "A public landing page for one of my websites."
+    },
+    {
+      "name": "mindmappr",
+      "url": "https://github.com/midnghtsapphire/mindmappr",
+      "commits": 64,
+      "created": "2026-02-25",
+      "language": "JavaScript",
+      "stars": 1,
+      "note": "MindMappr: a mind-mapping app that turns ideas into maps."
+    },
+    {
+      "name": "revvel-hail",
+      "url": "https://github.com/midnghtsapphire/revvel-hail",
+      "commits": 47,
+      "created": "2026-11-02",
+      "language": null,
+      "stars": 0,
+      "note": "Project home for governance docs and the Strata / Global Mapping build."
+    },
+    {
+      "name": "rvvel",
+      "url": "https://github.com/midnghtsapphire/rvvel",
+      "commits": 44,
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "stars": 0,
+      "note": "Rvvel master platform: the hub for a set of AI-powered apps."
+    },
+    {
+      "name": "XHUMANITY",
+      "url": "https://github.com/midnghtsapphire/XHUMANITY",
+      "commits": 36,
+      "created": "2021-10-22",
+      "language": null,
+      "stars": 1,
+      "note": "An early project about cutting carbon, kept going into 2026."
+    },
+    {
+      "name": "ocean2-v2-research",
+      "url": "https://github.com/midnghtsapphire/ocean2-v2-research",
+      "commits": 31,
+      "created": "2026-02-20",
+      "language": "Python",
+      "stars": 0,
+      "note": "Ocean research notes and experiments."
+    },
+    {
+      "name": "oath-gate-connect",
+      "url": "https://github.com/midnghtsapphire/oath-gate-connect",
+      "commits": 27,
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "stars": 0,
+      "note": "Oath Gate Connect: accounts and sign-in for the wedding and ceremony tools."
+    },
+    {
+      "name": "kdp-agent-fleet",
+      "url": "https://github.com/midnghtsapphire/kdp-agent-fleet",
+      "commits": 26,
+      "created": "2026-10-25",
+      "language": "Python",
+      "stars": 0,
+      "note": "A publishing automation setup for books."
+    },
+    {
+      "name": "Meetaudreyevans",
+      "url": "https://github.com/midnghtsapphire/Meetaudreyevans",
+      "commits": 24,
+      "created": "2026-01-23",
+      "language": "JavaScript",
+      "stars": 0,
+      "note": "Life Hub: the personal home base site."
+    }
+  ],
+  "projectsStarted": [
+    {
+      "name": "drive-easy-insure",
+      "url": "https://github.com/midnghtsapphire/drive-easy-insure",
+      "created": "2026-01-07",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "cozy-haven-hub",
+      "url": "https://github.com/midnghtsapphire/cozy-haven-hub",
+      "created": "2026-01-07",
+      "language": "TypeScript",
+      "commits": 9
+    },
+    {
+      "name": "neurooz",
+      "url": "https://github.com/midnghtsapphire/neurooz",
+      "created": "2026-01-08",
+      "language": "TypeScript",
+      "commits": 125
+    },
+    {
+      "name": "SSRN-AUTOMATION",
+      "url": "https://github.com/midnghtsapphire/SSRN-AUTOMATION",
+      "created": "2026-01-22",
+      "language": "Python",
+      "commits": 13
+    },
+    {
+      "name": "SSRN_Whitepapers",
+      "url": "https://github.com/midnghtsapphire/SSRN_Whitepapers",
+      "created": "2026-01-22",
+      "language": null,
+      "commits": 14
+    },
+    {
+      "name": "Meetaudreyevans",
+      "url": "https://github.com/midnghtsapphire/Meetaudreyevans",
+      "created": "2026-01-23",
+      "language": "JavaScript",
+      "commits": 24
+    },
+    {
+      "name": "Mechatronopolis",
+      "url": "https://github.com/midnghtsapphire/Mechatronopolis",
+      "created": "2026-01-27",
+      "language": "JavaScript",
+      "commits": 14
+    },
+    {
+      "name": "code-review-mcp-server",
+      "url": "https://github.com/midnghtsapphire/code-review-mcp-server",
+      "created": "2026-01-28",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "the-alt-text",
+      "url": "https://github.com/midnghtsapphire/the-alt-text",
+      "created": "2026-01-29",
+      "language": "TypeScript",
+      "commits": 13
+    },
+    {
+      "name": "oz-prompt-library",
+      "url": "https://github.com/midnghtsapphire/oz-prompt-library",
+      "created": "2026-01-30",
+      "language": null,
+      "commits": 5
+    },
+    {
+      "name": "rags",
+      "url": "https://github.com/midnghtsapphire/rags",
+      "created": "2026-01-30",
+      "language": null,
+      "commits": 6
+    },
+    {
+      "name": "universal_oz",
+      "url": "https://github.com/midnghtsapphire/universal_oz",
+      "created": "2026-01-30",
+      "language": "Python",
+      "commits": 4
+    },
+    {
+      "name": "WEBSITE-FACTORY-API",
+      "url": "https://github.com/midnghtsapphire/WEBSITE-FACTORY-API",
+      "created": "2026-01-30",
+      "language": null,
+      "commits": 2
+    },
+    {
+      "name": "WEBSITE-FACTORY-GENERATOR",
+      "url": "https://github.com/midnghtsapphire/WEBSITE-FACTORY-GENERATOR",
+      "created": "2026-01-30",
+      "language": null,
+      "commits": 2
+    },
+    {
+      "name": "premolt",
+      "url": "https://github.com/midnghtsapphire/premolt",
+      "created": "2026-02-03",
+      "language": "TypeScript",
+      "commits": 8
+    },
+    {
+      "name": "Lifehub",
+      "url": "https://github.com/midnghtsapphire/Lifehub",
+      "created": "2026-02-06",
+      "language": null,
+      "commits": 3
+    },
+    {
+      "name": "affiliate-marketing-system",
+      "url": "https://github.com/midnghtsapphire/affiliate-marketing-system",
+      "created": "2026-02-07",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "MCP-AUTH",
+      "url": "https://github.com/midnghtsapphire/MCP-AUTH",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 13
+    },
+    {
+      "name": "MCP-AFFILIATE",
+      "url": "https://github.com/midnghtsapphire/MCP-AFFILIATE",
+      "created": "2026-02-07",
+      "language": "TypeScript",
+      "commits": 11
+    },
+    {
+      "name": "MCP-PAYMENT",
+      "url": "https://github.com/midnghtsapphire/MCP-PAYMENT",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-SUBSCRIPTION",
+      "url": "https://github.com/midnghtsapphire/MCP-SUBSCRIPTION",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-USER-DASHBOARD",
+      "url": "https://github.com/midnghtsapphire/MCP-USER-DASHBOARD",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-ADMIN-DASHBOARD",
+      "url": "https://github.com/midnghtsapphire/MCP-ADMIN-DASHBOARD",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-BRANDING",
+      "url": "https://github.com/midnghtsapphire/MCP-BRANDING",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 10
+    },
+    {
+      "name": "MCP-AD-CAMPAIGN",
+      "url": "https://github.com/midnghtsapphire/MCP-AD-CAMPAIGN",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-AI-CHAT",
+      "url": "https://github.com/midnghtsapphire/MCP-AI-CHAT",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 7
+    },
+    {
+      "name": "MCP-WEBSITE-GENERATOR",
+      "url": "https://github.com/midnghtsapphire/MCP-WEBSITE-GENERATOR",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-DATA-MANAGEMENT",
+      "url": "https://github.com/midnghtsapphire/MCP-DATA-MANAGEMENT",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-REPORTS",
+      "url": "https://github.com/midnghtsapphire/MCP-REPORTS",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 5
+    },
+    {
+      "name": "MCP-KUBERNETES",
+      "url": "https://github.com/midnghtsapphire/MCP-KUBERNETES",
+      "created": "2026-02-07",
+      "language": "Shell",
+      "commits": 10
+    },
+    {
+      "name": "MCP-SOFTWARE-DISCOVERY",
+      "url": "https://github.com/midnghtsapphire/MCP-SOFTWARE-DISCOVERY",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 10
+    },
+    {
+      "name": "MCP-CODE-REVIEW",
+      "url": "https://github.com/midnghtsapphire/MCP-CODE-REVIEW",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-SEO-ACCESSIBILITY",
+      "url": "https://github.com/midnghtsapphire/MCP-SEO-ACCESSIBILITY",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-EMAIL-MARKETING",
+      "url": "https://github.com/midnghtsapphire/MCP-EMAIL-MARKETING",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-ANALYTICS",
+      "url": "https://github.com/midnghtsapphire/MCP-ANALYTICS",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-CONTENT-CALENDAR",
+      "url": "https://github.com/midnghtsapphire/MCP-CONTENT-CALENDAR",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-AB-TESTING",
+      "url": "https://github.com/midnghtsapphire/MCP-AB-TESTING",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-CUSTOMER-SUPPORT",
+      "url": "https://github.com/midnghtsapphire/MCP-CUSTOMER-SUPPORT",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "MCP-LOCALIZATION",
+      "url": "https://github.com/midnghtsapphire/MCP-LOCALIZATION",
+      "created": "2026-02-07",
+      "language": "Dockerfile",
+      "commits": 8
+    },
+    {
+      "name": "reese-reviews",
+      "url": "https://github.com/midnghtsapphire/reese-reviews",
+      "created": "2026-02-09",
+      "language": "TypeScript",
+      "commits": 231
+    },
+    {
+      "name": "drive-organizer",
+      "url": "https://github.com/midnghtsapphire/drive-organizer",
+      "created": "2026-02-13",
+      "language": "Python",
+      "commits": 9
+    },
+    {
+      "name": "gmail-organizer",
+      "url": "https://github.com/midnghtsapphire/gmail-organizer",
+      "created": "2026-02-13",
+      "language": "Python",
+      "commits": 18
+    },
+    {
+      "name": "openclaw-skills-hub",
+      "url": "https://github.com/midnghtsapphire/openclaw-skills-hub",
+      "created": "2026-02-13",
+      "language": "Python",
+      "commits": 4
+    },
+    {
+      "name": "revvel-expert-skills",
+      "url": "https://github.com/midnghtsapphire/revvel-expert-skills",
+      "created": "2026-02-14",
+      "language": "Python",
+      "commits": 6
+    },
+    {
+      "name": "revvel-email-organizer",
+      "url": "https://github.com/midnghtsapphire/revvel-email-organizer",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 18
+    },
+    {
+      "name": "revvel-music-studio",
+      "url": "https://github.com/midnghtsapphire/revvel-music-studio",
+      "created": "2026-02-14",
+      "language": "Python",
+      "commits": 9
+    },
+    {
+      "name": "revvel-forensic-studio",
+      "url": "https://github.com/midnghtsapphire/revvel-forensic-studio",
+      "created": "2026-02-14",
+      "language": "Python",
+      "commits": 12
+    },
+    {
+      "name": "revvel-template-library",
+      "url": "https://github.com/midnghtsapphire/revvel-template-library",
+      "created": "2026-02-14",
+      "language": "Python",
+      "commits": 6
+    },
+    {
+      "name": "radiant-recommends-app",
+      "url": "https://github.com/midnghtsapphire/radiant-recommends-app",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "anime-ascend",
+      "url": "https://github.com/midnghtsapphire/anime-ascend",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 9
+    },
+    {
+      "name": "trusty-agents",
+      "url": "https://github.com/midnghtsapphire/trusty-agents",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 2
+    },
+    {
+      "name": "exact-match-display",
+      "url": "https://github.com/midnghtsapphire/exact-match-display",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 12
+    },
+    {
+      "name": "guardaio",
+      "url": "https://github.com/midnghtsapphire/guardaio",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "skin-ai-advisor",
+      "url": "https://github.com/midnghtsapphire/skin-ai-advisor",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 1
+    },
+    {
+      "name": "muse-maker",
+      "url": "https://github.com/midnghtsapphire/muse-maker",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 2
+    },
+    {
+      "name": "sovereign-ai-hub",
+      "url": "https://github.com/midnghtsapphire/sovereign-ai-hub",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 9
+    },
+    {
+      "name": "carbon-champions",
+      "url": "https://github.com/midnghtsapphire/carbon-champions",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "lifeos-hub",
+      "url": "https://github.com/midnghtsapphire/lifeos-hub",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 7
+    },
+    {
+      "name": "agent-guardian",
+      "url": "https://github.com/midnghtsapphire/agent-guardian",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 0
+    },
+    {
+      "name": "rent-anything-hub",
+      "url": "https://github.com/midnghtsapphire/rent-anything-hub",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "talent-ladder",
+      "url": "https://github.com/midnghtsapphire/talent-ladder",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 4
+    },
+    {
+      "name": "nomad-navigator",
+      "url": "https://github.com/midnghtsapphire/nomad-navigator",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 23
+    },
+    {
+      "name": "soil-soul-map",
+      "url": "https://github.com/midnghtsapphire/soil-soul-map",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "skill-builder-mobile",
+      "url": "https://github.com/midnghtsapphire/skill-builder-mobile",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "neighborly-services",
+      "url": "https://github.com/midnghtsapphire/neighborly-services",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 20
+    },
+    {
+      "name": "longevity-insights",
+      "url": "https://github.com/midnghtsapphire/longevity-insights",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "climate-resilience-navigator",
+      "url": "https://github.com/midnghtsapphire/climate-resilience-navigator",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "food-freedom-ai",
+      "url": "https://github.com/midnghtsapphire/food-freedom-ai",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 14
+    },
+    {
+      "name": "survivor-soul-songs",
+      "url": "https://github.com/midnghtsapphire/survivor-soul-songs",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "toastbot-ai-scribe",
+      "url": "https://github.com/midnghtsapphire/toastbot-ai-scribe",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 5
+    },
+    {
+      "name": "wedlock-wizard-mobile",
+      "url": "https://github.com/midnghtsapphire/wedlock-wizard-mobile",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 7
+    },
+    {
+      "name": "instant-ordain-certificate-pro",
+      "url": "https://github.com/midnghtsapphire/instant-ordain-certificate-pro",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 9
+    },
+    {
+      "name": "oath-gate-connect",
+      "url": "https://github.com/midnghtsapphire/oath-gate-connect",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 27
+    },
+    {
+      "name": "rentiverse-finds-it-all-30",
+      "url": "https://github.com/midnghtsapphire/rentiverse-finds-it-all-30",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 4
+    },
+    {
+      "name": "tikiwash-autofill-frontend-kit-93",
+      "url": "https://github.com/midnghtsapphire/tikiwash-autofill-frontend-kit-93",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 9
+    },
+    {
+      "name": "TimelineTracker-1",
+      "url": "https://github.com/midnghtsapphire/TimelineTracker-1",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "MerchMaster",
+      "url": "https://github.com/midnghtsapphire/MerchMaster",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "VowGenerator",
+      "url": "https://github.com/midnghtsapphire/VowGenerator",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "SmartBirthdayIdeascom",
+      "url": "https://github.com/midnghtsapphire/SmartBirthdayIdeascom",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "HomecareListingscom",
+      "url": "https://github.com/midnghtsapphire/HomecareListingscom",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "FreeBirthdaycards",
+      "url": "https://github.com/midnghtsapphire/FreeBirthdaycards",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "TimelineTracker",
+      "url": "https://github.com/midnghtsapphire/TimelineTracker",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "Tikiwashbot_kickstarter",
+      "url": "https://github.com/midnghtsapphire/Tikiwashbot_kickstarter",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "Pawsitting",
+      "url": "https://github.com/midnghtsapphire/Pawsitting",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 1
+    },
+    {
+      "name": "BirthdayFreebies",
+      "url": "https://github.com/midnghtsapphire/BirthdayFreebies",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "PoliceScannerChatBot",
+      "url": "https://github.com/midnghtsapphire/PoliceScannerChatBot",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "GlowYourSpace",
+      "url": "https://github.com/midnghtsapphire/GlowYourSpace",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "StarbucksSecretSips",
+      "url": "https://github.com/midnghtsapphire/StarbucksSecretSips",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 1
+    },
+    {
+      "name": "GodsofInsurance",
+      "url": "https://github.com/midnghtsapphire/GodsofInsurance",
+      "created": "2026-02-14",
+      "language": "TypeScript",
+      "commits": 1
+    },
+    {
+      "name": "SymbolSoulConnect",
+      "url": "https://github.com/midnghtsapphire/SymbolSoulConnect",
+      "created": "2026-02-14",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "code-review-repo",
+      "url": "https://github.com/midnghtsapphire/code-review-repo",
+      "created": "2026-02-14",
+      "language": "Python",
+      "commits": 4
+    },
+    {
+      "name": "rvvel-affiliate-links-mcp",
+      "url": "https://github.com/midnghtsapphire/rvvel-affiliate-links-mcp",
+      "created": "2026-02-15",
+      "language": "TypeScript",
+      "commits": 5
+    },
+    {
+      "name": "smart-ai-router",
+      "url": "https://github.com/midnghtsapphire/smart-ai-router",
+      "created": "2026-02-15",
+      "language": "Python",
+      "commits": 5
+    },
+    {
+      "name": "audrey-evans-official",
+      "url": "https://github.com/midnghtsapphire/audrey-evans-official",
+      "created": "2026-02-15",
+      "language": "Python",
+      "commits": 16
+    },
+    {
+      "name": "rvvel",
+      "url": "https://github.com/midnghtsapphire/rvvel",
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "commits": 44
+    },
+    {
+      "name": "project-face",
+      "url": "https://github.com/midnghtsapphire/project-face",
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "commits": 10
+    },
+    {
+      "name": "thealttext",
+      "url": "https://github.com/midnghtsapphire/thealttext",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 7
+    },
+    {
+      "name": "universal-data-router",
+      "url": "https://github.com/midnghtsapphire/universal-data-router",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 5
+    },
+    {
+      "name": "ai-benchmarking-tool",
+      "url": "https://github.com/midnghtsapphire/ai-benchmarking-tool",
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "meetaudreyevans-dashboard",
+      "url": "https://github.com/midnghtsapphire/meetaudreyevans-dashboard",
+      "created": "2026-02-16",
+      "language": "JavaScript",
+      "commits": 18
+    },
+    {
+      "name": "datascope-standalone",
+      "url": "https://github.com/midnghtsapphire/datascope-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 6
+    },
+    {
+      "name": "marketing-automation-standalone",
+      "url": "https://github.com/midnghtsapphire/marketing-automation-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 22
+    },
+    {
+      "name": "project-face-standalone",
+      "url": "https://github.com/midnghtsapphire/project-face-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 4
+    },
+    {
+      "name": "thealttext-standalone",
+      "url": "https://github.com/midnghtsapphire/thealttext-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 3
+    },
+    {
+      "name": "data-router-standalone",
+      "url": "https://github.com/midnghtsapphire/data-router-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 7
+    },
+    {
+      "name": "ai-benchmarking-standalone",
+      "url": "https://github.com/midnghtsapphire/ai-benchmarking-standalone",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 3
+    },
+    {
+      "name": "in-the-wild-auto-website",
+      "url": "https://github.com/midnghtsapphire/in-the-wild-auto-website",
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "commits": 19
+    },
+    {
+      "name": "thealttext-frontend",
+      "url": "https://github.com/midnghtsapphire/thealttext-frontend",
+      "created": "2026-02-16",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "thealttext-backend",
+      "url": "https://github.com/midnghtsapphire/thealttext-backend",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 8
+    },
+    {
+      "name": "auto-deploy-stores",
+      "url": "https://github.com/midnghtsapphire/auto-deploy-stores",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 0
+    },
+    {
+      "name": "revvel-skills-vault",
+      "url": "https://github.com/midnghtsapphire/revvel-skills-vault",
+      "created": "2026-02-16",
+      "language": "Python",
+      "commits": 10
+    },
+    {
+      "name": "revvel-skill-runner",
+      "url": "https://github.com/midnghtsapphire/revvel-skill-runner",
+      "created": "2026-02-17",
+      "language": "TypeScript",
+      "commits": 0
+    },
+    {
+      "name": "OpenClaw_DigitalOcean",
+      "url": "https://github.com/midnghtsapphire/OpenClaw_DigitalOcean",
+      "created": "2026-02-17",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "ocean2-v2-research",
+      "url": "https://github.com/midnghtsapphire/ocean2-v2-research",
+      "created": "2026-02-20",
+      "language": "Python",
+      "commits": 31
+    },
+    {
+      "name": "zenodo-auto-publish",
+      "url": "https://github.com/midnghtsapphire/zenodo-auto-publish",
+      "created": "2026-02-20",
+      "language": "Python",
+      "commits": 7
+    },
+    {
+      "name": "RevvelPress",
+      "url": "https://github.com/midnghtsapphire/RevvelPress",
+      "created": "2026-02-20",
+      "language": "TypeScript",
+      "commits": 1
+    },
+    {
+      "name": "zeuroo",
+      "url": "https://github.com/midnghtsapphire/zeuroo",
+      "created": "2026-02-20",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "anime-ascend-wellness",
+      "url": "https://github.com/midnghtsapphire/anime-ascend-wellness",
+      "created": "2026-02-20",
+      "language": "TypeScript",
+      "commits": 0
+    },
+    {
+      "name": "mindmappr-setup",
+      "url": "https://github.com/midnghtsapphire/mindmappr-setup",
+      "created": "2026-02-20",
+      "language": "Python",
+      "commits": 6
+    },
+    {
+      "name": "yumyumcode",
+      "url": "https://github.com/midnghtsapphire/yumyumcode",
+      "created": "2026-02-21",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "openclaw-ui",
+      "url": "https://github.com/midnghtsapphire/openclaw-ui",
+      "created": "2026-02-25",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "mindmappr",
+      "url": "https://github.com/midnghtsapphire/mindmappr",
+      "created": "2026-02-25",
+      "language": "JavaScript",
+      "commits": 64
+    },
+    {
+      "name": "meetaudreyevans-website",
+      "url": "https://github.com/midnghtsapphire/meetaudreyevans-website",
+      "created": "2026-02-25",
+      "language": "HTML",
+      "commits": 6
+    },
+    {
+      "name": "universal-sar-app",
+      "url": "https://github.com/midnghtsapphire/universal-sar-app",
+      "created": "2026-04-03",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "FLEXTINA",
+      "url": "https://github.com/midnghtsapphire/FLEXTINA",
+      "created": "2026-04-11",
+      "language": "Python",
+      "commits": 5
+    },
+    {
+      "name": "Soup2Bowl",
+      "url": "https://github.com/midnghtsapphire/Soup2Bowl",
+      "created": "2026-04-30",
+      "language": "HTML",
+      "commits": 6
+    },
+    {
+      "name": "melody-intel",
+      "url": "https://github.com/midnghtsapphire/melody-intel",
+      "created": "2026-05-06",
+      "language": "TypeScript",
+      "commits": 6
+    },
+    {
+      "name": "Music-Videos",
+      "url": "https://github.com/midnghtsapphire/Music-Videos",
+      "created": "2026-05-15",
+      "language": null,
+      "commits": 0
+    },
+    {
+      "name": "sessiono",
+      "url": "https://github.com/midnghtsapphire/sessiono",
+      "created": "2026-05-19",
+      "language": "HTML",
+      "commits": 8
+    },
+    {
+      "name": "oz-os",
+      "url": "https://github.com/midnghtsapphire/oz-os",
+      "created": "2026-06-01",
+      "language": "Python",
+      "commits": 8
+    },
+    {
+      "name": "bar-chart-race-engine",
+      "url": "https://github.com/midnghtsapphire/bar-chart-race-engine",
+      "created": "2026-06-01",
+      "language": "Python",
+      "commits": 9
+    },
+    {
+      "name": "vines",
+      "url": "https://github.com/midnghtsapphire/vines",
+      "created": "2026-06-30",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "Governance-ape-cli-errors",
+      "url": "https://github.com/midnghtsapphire/Governance-ape-cli-errors",
+      "created": "2026-07-04",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "revvel-finishers",
+      "url": "https://github.com/midnghtsapphire/revvel-finishers",
+      "created": "2026-08-01",
+      "language": "Shell",
+      "commits": 4
+    },
+    {
+      "name": "revvel-market-scout-gha",
+      "url": "https://github.com/midnghtsapphire/revvel-market-scout-gha",
+      "created": "2026-08-15",
+      "language": "Python",
+      "commits": 12
+    },
+    {
+      "name": "oaudrey-bernstein-deterministic-factory",
+      "url": "https://github.com/midnghtsapphire/oaudrey-bernstein-deterministic-factory",
+      "created": "2026-08-19",
+      "language": null,
+      "commits": 0
+    },
+    {
+      "name": "revvel-metal-findings",
+      "url": "https://github.com/midnghtsapphire/revvel-metal-findings",
+      "created": "2026-08-22",
+      "language": null,
+      "commits": 113
+    },
+    {
+      "name": "playlist-atlas",
+      "url": "https://github.com/midnghtsapphire/playlist-atlas",
+      "created": "2026-08-24",
+      "language": "TypeScript",
+      "commits": 3
+    },
+    {
+      "name": "Sakura_Property_Scout",
+      "url": "https://github.com/midnghtsapphire/Sakura_Property_Scout",
+      "created": "2026-08-25",
+      "language": "HTML",
+      "commits": 14
+    },
+    {
+      "name": "revvel-twin-run",
+      "url": "https://github.com/midnghtsapphire/revvel-twin-run",
+      "created": "2026-08-27",
+      "language": "JavaScript",
+      "commits": 4
+    },
+    {
+      "name": "revvel-dark-run",
+      "url": "https://github.com/midnghtsapphire/revvel-dark-run",
+      "created": "2026-08-27",
+      "language": "JavaScript",
+      "commits": 1
+    },
+    {
+      "name": "forkright",
+      "url": "https://github.com/midnghtsapphire/forkright",
+      "created": "2026-09-24",
+      "language": "HTML",
+      "commits": 1
+    },
+    {
+      "name": "forensic-finders-records",
+      "url": "https://github.com/midnghtsapphire/forensic-finders-records",
+      "created": "2026-10-09",
+      "language": "Python",
+      "commits": 6
+    },
+    {
+      "name": "kdp-agent-fleet",
+      "url": "https://github.com/midnghtsapphire/kdp-agent-fleet",
+      "created": "2026-10-25",
+      "language": "Python",
+      "commits": 26
+    },
+    {
+      "name": "background-screening-specialist",
+      "url": "https://github.com/midnghtsapphire/background-screening-specialist",
+      "created": "2026-10-26",
+      "language": null,
+      "commits": 1
+    },
+    {
+      "name": "strata-mapping",
+      "url": "https://github.com/midnghtsapphire/strata-mapping",
+      "created": "2026-11-02",
+      "language": "Python",
+      "commits": 3
+    },
+    {
+      "name": "revvel-hail",
+      "url": "https://github.com/midnghtsapphire/revvel-hail",
+      "created": "2026-11-02",
+      "language": null,
+      "commits": 47
+    },
+    {
+      "name": "GIT-FLEET",
+      "url": "https://github.com/midnghtsapphire/GIT-FLEET",
+      "created": "2026-11-03",
+      "language": "JavaScript",
+      "commits": 17
+    },
+    {
+      "name": "midnghtsapphire",
+      "url": "https://github.com/midnghtsapphire/midnghtsapphire",
+      "created": "2026-11-05",
+      "language": null,
+      "commits": 4
+    },
+    {
+      "name": "wr-4600-photon-bench",
+      "url": "https://github.com/midnghtsapphire/wr-4600-photon-bench",
+      "created": "2026-11-09",
+      "language": null,
+      "commits": 0
+    },
+    {
+      "name": "global-fusion-digest",
+      "url": "https://github.com/midnghtsapphire/global-fusion-digest",
+      "created": "2026-11-12",
+      "language": "JavaScript",
+      "commits": 0
+    },
+    {
+      "name": "global-fusion-console",
+      "url": "https://github.com/midnghtsapphire/global-fusion-console",
+      "created": "2026-11-12",
+      "language": "TypeScript",
+      "commits": 0
+    },
+    {
+      "name": "manus-fleets",
+      "url": "https://github.com/midnghtsapphire/manus-fleets",
+      "created": "2026-11-12",
+      "language": null,
+      "commits": 0
+    },
+    {
+      "name": "oaudrey-pages",
+      "url": "https://github.com/midnghtsapphire/oaudrey-pages",
+      "created": "2026-11-12",
+      "language": "HTML",
+      "commits": 98
+    },
+    {
+      "name": "github-free-toolkit",
+      "url": "https://github.com/midnghtsapphire/github-free-toolkit",
+      "created": "2026-11-14",
+      "language": "JavaScript",
+      "commits": 6
+    },
+    {
+      "name": "eco-anchor-site",
+      "url": "https://github.com/midnghtsapphire/eco-anchor-site",
+      "created": "2026-11-16",
+      "language": "HTML",
+      "commits": 1
+    },
+    {
+      "name": "gitleaks-demo",
+      "url": "https://github.com/midnghtsapphire/gitleaks-demo",
+      "created": "2026-11-26",
+      "language": "Shell",
+      "commits": 3
+    },
+    {
+      "name": "AtomicCypher",
+      "url": "https://github.com/midnghtsapphire/AtomicCypher",
+      "created": "2026-11-26",
+      "language": null,
+      "commits": 3
+    },
+    {
+      "name": "corpus-provenance-audit",
+      "url": "https://github.com/midnghtsapphire/corpus-provenance-audit",
+      "created": "2026-11-28",
+      "language": "Python",
+      "commits": 3
+    },
+    {
+      "name": "linear-a-open-data",
+      "url": "https://github.com/midnghtsapphire/linear-a-open-data",
+      "created": "2026-11-29",
+      "language": null,
+      "commits": 2
+    },
+    {
+      "name": "atomiccipher",
+      "url": "https://github.com/midnghtsapphire/atomiccipher",
+      "created": "2026-11-30",
+      "language": null,
+      "commits": 5
+    },
+    {
+      "name": "atomicledger",
+      "url": "https://github.com/midnghtsapphire/atomicledger",
+      "created": "2026-11-30",
+      "language": null,
+      "commits": 2
+    },
+    {
+      "name": "book-index",
+      "url": "https://github.com/midnghtsapphire/book-index",
+      "created": "2026-12-05",
+      "language": null,
+      "commits": 3
+    },
+    {
+      "name": "hearth-open-studio",
+      "url": "https://github.com/midnghtsapphire/hearth-open-studio",
+      "created": "2026-12-28",
+      "language": "JavaScript",
+      "commits": 3
+    },
+    {
+      "name": "mindmappr-remembers",
+      "url": "https://github.com/midnghtsapphire/mindmappr-remembers",
+      "created": "2026-12-28",
+      "language": "JavaScript",
+      "commits": 2
+    },
+    {
+      "name": "clearline-intake",
+      "url": "https://github.com/midnghtsapphire/clearline-intake",
+      "created": "2026-12-28",
+      "language": "JavaScript",
+      "commits": 3
+    },
+    {
+      "name": "one-thing-now",
+      "url": "https://github.com/midnghtsapphire/one-thing-now",
+      "created": "2026-12-28",
+      "language": "TypeScript",
+      "commits": 4
+    },
+    {
+      "name": "notes-desk",
+      "url": "https://github.com/midnghtsapphire/notes-desk",
+      "created": "2026-12-28",
+      "language": "JavaScript",
+      "commits": 2
+    },
+    {
+      "name": "linear-a-universal-tester",
+      "url": "https://github.com/midnghtsapphire/linear-a-universal-tester",
+      "created": "2026-12-28",
+      "language": "HTML",
+      "commits": 3
+    },
+    {
+      "name": "see-for-me",
+      "url": "https://github.com/midnghtsapphire/see-for-me",
+      "created": "2026-12-28",
+      "language": "HTML",
+      "commits": 2
+    },
+    {
+      "name": "vesuvius-3d-ink",
+      "url": "https://github.com/midnghtsapphire/vesuvius-3d-ink",
+      "created": "2026-12-28",
+      "language": "Python",
+      "commits": 2
+    },
+    {
+      "name": "vesuvius-surface-snap",
+      "url": "https://github.com/midnghtsapphire/vesuvius-surface-snap",
+      "created": "2026-12-28",
+      "language": "Python",
+      "commits": 2
+    },
+    {
+      "name": "badges",
+      "url": "https://github.com/midnghtsapphire/badges",
+      "created": "2026-12-29",
+      "language": "HTML",
+      "commits": 2
+    }
+  ],
+  "milestones": [
+    {
+      "date": "2026-01-07",
+      "title": "First new public project of the year",
+      "text": "drive-easy-insure was the first public repository started in 2026."
+    },
+    {
+      "date": "2026-01-08",
+      "title": "Neurooz begins",
+      "text": "neurooz, an ADHD-friendly productivity and money helper, was started in January."
+    },
+    {
+      "date": "2026-02-01",
+      "title": "February: the big build-out",
+      "text": "124 public repositories were started in February, more than any other month."
+    },
+    {
+      "date": "2026-04-08",
+      "title": "Busiest day",
+      "text": "830 contributions on April 8."
+    },
+    {
+      "date": "2026-06-12",
+      "title": "Longest streak",
+      "text": "75 days in a row with contributions, from June 12 to August 25."
+    },
+    {
+      "date": "2026-07-01",
+      "title": "July: busiest month",
+      "text": "4,860 contributions in July."
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Linear A research goes public",
+      "text": "Late November brought public repositories for the Linear A and undeciphered-script research."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Contest season",
+      "text": "In late December a run of accessible tools and research demos was built for hackathons and challenges."
+    }
+  ],
+  "notes": {
+    "privacy": "Only public repositories are named. Private work is included only in aggregate contribution counts.",
+    "sources": "GitHub GraphQL contribution calendar and public repository metadata, read with the GitHub CLI."
+  }
+}

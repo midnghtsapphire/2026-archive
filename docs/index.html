@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audrey Evans · 2026 Archive</title>
+  <meta name="description" content="A personal archive of Audrey Evans's 2026 building year on GitHub: contribution timeline, months, languages, public projects and milestones.">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffffff'/%3E%3Crect x='4' y='4' width='24' height='24' rx='4' fill='none' stroke='%230b3d91' stroke-width='3'/%3E%3Ctext x='16' y='21' font-size='11' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%230b3d91'%3E26%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">A personal archive</p>
+      <h1>My 2026 Archive</h1>
+      <p class="lede">One year of building, counted from my GitHub activity. Every square below is a day. Every bar is a month. The projects named here are the public ones.</p>
+      <nav aria-label="Sections">
+        <ul class="nav-list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#months">Months</a></li>
+          <li><a href="#languages">Languages</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#milestones">Milestones</a></li>
+          <li><a href="#about">About the data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <noscript><p class="notice">This archive needs JavaScript to draw its charts. The same numbers are in <a href="data/archive.json">data/archive.json</a>.</p></noscript>
+    <p id="status" class="notice" role="status" hidden></p>
+
+    <section id="overview" aria-labelledby="overview-h">
+      <h2 id="overview-h">Overview</h2>
+      <ul class="stats" id="stats"></ul>
+    </section>
+
+    <section id="timeline" aria-labelledby="timeline-h">
+      <h2 id="timeline-h">Contribution timeline</h2>
+      <p>Each square is one day of 2026. Darker blue means more contributions that day, and every day's exact count is in the table under the calendar, so color is never the only clue.</p>
+      <div class="legend" aria-hidden="true" id="legend"></div>
+      <div class="calendar-scroll" tabindex="0" role="region" aria-label="Contribution calendar, scroll sideways to see the whole year">
+        <div id="calendar" class="calendar" role="img" aria-label="Contribution calendar for 2026"></div>
+      </div>
+      <details>
+        <summary>See the daily counts as a table, month by month</summary>
+        <div id="daily-tables"></div>
+      </details>
+    </section>
+
+    <section id="months" aria-labelledby="months-h">
+      <h2 id="months-h">Month by month</h2>
+      <p>Blue bars show all contributions. Orange bars show commits to public repositories. Private work is counted in the blue bars but never named.</p>
+      <div class="key" aria-hidden="true">
+        <span><i class="swatch swatch-all"></i>All contributions</span>
+        <span><i class="swatch swatch-public"></i>Public commits</span>
+      </div>
+      <div id="month-chart" class="month-chart"></div>
+      <details open>
+        <summary>Month table</summary>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Month table">
+          <table id="month-table">
+            <caption>Activity by month in 2026</caption>
+            <thead><tr><th scope="col">Month</th><th scope="col">All contributions</th><th scope="col">Public commits</th><th scope="col">Public repos started</th><th scope="col">Active days</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section id="languages" aria-labelledby="languages-h">
+      <h2 id="languages-h">Languages</h2>
+      <p>Counted by the main language of each public repository I started myself (forks left out).</p>
+      <div id="lang-chart" class="bars"></div>
+      <details>
+        <summary>Languages by share of code</summary>
+        <p>Share of code by size. Large saved web pages make HTML look bigger than the number of projects would suggest.</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Languages by share of code">
+          <table id="lang-table">
+            <caption>Languages by bytes of code in original public repositories</caption>
+            <thead><tr><th scope="col">Language</th><th scope="col">Share</th><th scope="col">Repositories where it is the main language</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Top public projects</h2>
+      <p>The public projects I committed to most in 2026.</p>
+      <ol class="projects" id="top-projects"></ol>
+      <details>
+        <summary>Every public project I started in 2026</summary>
+        <div class="table-scroll tall" tabindex="0" role="region" aria-label="All public projects started in 2026">
+          <table id="all-projects">
+            <caption>Original public repositories started in 2026, in date order</caption>
+            <thead><tr><th scope="col">Started</th><th scope="col">Project</th><th scope="col">Main language</th><th scope="col">Commits in 2026</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section id="milestones" aria-labelledby="milestones-h">
+      <h2 id="milestones-h">Milestones</h2>
+      <ol class="timeline" id="milestone-list"></ol>
+    </section>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About the data</h2>
+      <div class="cards">
+        <article>
+          <h3>Where the numbers come from</h3>
+          <p>A script in this repository reads my 2026 GitHub contribution calendar and my public repository details, then saves them as one static file, <a href="data/archive.json">archive.json</a>. The page reads that file, so it needs no login and no token. <span id="generated"></span></p>
+        </article>
+        <article>
+          <h3>Privacy</h3>
+          <p>Only public repositories are named. Work in private repositories shows up only as part of the total counts. No private names, titles, emails or personal details are included.</p>
+        </article>
+        <article>
+          <h3>How AI helped</h3>
+          <p>I build with AI coding assistants, and they helped write the script, the page and this text. I chose what belongs in the archive and checked the numbers against GitHub. No AI runs on this page: everything you see comes from the saved snapshot.</p>
+        </article>
+        <article>
+          <h3>Credits</h3>
+          <p>The site is plain HTML, CSS and JavaScript with no third-party libraries, fonts or trackers. The data comes from GitHub. The snapshot script uses the GitHub CLI (<a href="https://github.com/cli/cli">cli/cli</a>, MIT license) and the Python standard library. Code is MIT licensed.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by Audrey Evans · <a href="https://github.com/midnghtsapphire">github.com/midnghtsapphire</a> · <a href="https://github.com/midnghtsapphire/2026-archive">Source code</a></p>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>

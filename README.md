@@ -1,0 +1,60 @@
+# My 2026 Archive
+
+**Live site:** https://midnghtsapphire.github.io/2026-archive/
+
+A personal archive of my 2026 building year, made from my GitHub activity. It shows:
+
+- a contribution timeline for every day of 2026, with the daily counts also as tables
+- month-by-month bars for all contributions and for commits to public repositories
+- the languages I used most, by main language of each public repository
+- my top public projects, and a list of every public project I started in 2026
+- milestones from the year
+
+![Screenshot of the 2026 Archive site](docs/assets/screenshot.png)
+
+This is my entry for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30).
+
+## How it works
+
+1. `scripts/build_snapshot.py` reads my 2026 contribution calendar and my public repository details with the [GitHub CLI](https://cli.github.com/).
+2. It writes one static file, `docs/data/archive.json`.
+3. `docs/index.html`, `docs/styles.css` and `docs/app.js` draw the page from that file. The site needs no login, no token and no server code.
+
+To rebuild the snapshot:
+
+```bash
+gh auth login
+python3 scripts/build_snapshot.py --year 2026
+```
+
+To preview locally:
+
+```bash
+cd docs && python3 -m http.server 8000
+```
+
+## Privacy
+
+Only public repositories are named. Work in private repositories is included only as part of the total counts. No private repository names, issue or pull request titles, commit messages, emails or personal details are included.
+
+## Accessibility
+
+- Light background with dark text. Every text color pair was checked to meet WCAG AAA contrast (7:1 or better).
+- Full keyboard navigation, a "Skip to main content" link, and a clear focus outline.
+- Charts never rely on color alone: bars have numbers next to them, and the calendar has a table of daily counts.
+- Plain system fonts, simple layout, no animation beyond smooth scrolling (turned off when reduced motion is set).
+- Works on phones; wide tables and the calendar scroll inside their own boxes.
+
+## How AI helped
+
+I build with AI coding assistants, and they helped write the snapshot script, the page and the text. I chose what belongs in the archive and checked the numbers against GitHub. The page itself runs no AI; it only reads the saved snapshot.
+
+## Credits
+
+- Plain HTML, CSS and JavaScript. No third-party libraries, fonts or trackers.
+- Data from GitHub (contribution calendar and public repository metadata).
+- The snapshot script uses the [GitHub CLI](https://github.com/cli/cli) (MIT license) and the Python standard library.
+
+## License
+
+[MIT](LICENSE) © 2026 Audrey Evans
