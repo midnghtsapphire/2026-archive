@@ -33,3 +33,11 @@ Append-only record of changes to this repository.
 - Updated README credits.
 - Ending hold: the last narration line, "The next chapter is 2027.", finishes at about 57 seconds. The 2027 end card then finishes appearing and stays on screen for about 3.8 seconds while the music fades out, and the movie ends at about 65 seconds.
 - Narration check: the short script is 15 short lines, one idea per line. Each line in the movie was matched back to the HeyGen recording, and each line ends in silence before the next line starts.
+
+## 2026-12-31 08:50 MT - 2026 movie v3 with presenter
+
+- What: Added `docs/assets/2026-archive-movie-v3.mp4` (64.77 seconds, 1920x1080, 23,386,726 bytes, under 25 MB).
+- Why: Audrey Evans asked for the contest videos to have more bang and to put her on camera, using her HeyGen avatar.
+- How: Used one HeyGen avatar video of her digital twin, lip-synced to the movie narration, with an energetic gesture setting. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the collage. Added a light music bed with impact hits at the section changes, and kept the previous narration and timing. The ending card reads "2027 / The next chapter" with "Thanks for watching" and holds before the fade. Compressed the finished cut so it stays under 25 MB. The earlier movie file is unchanged.
+- Verified: Full decode succeeded. The audio waveform matches the previous movie (correlation about 0.995). The last narration line finishes near 57 seconds, and the picture stays up until the fade in the final second, so the ending holds for several seconds. Checked the intro and ending frames: titles and "Thanks for watching" are fully visible.
+- Files: docs/assets/2026-archive-movie-v3.mp4, CHANGELOG.md, LEDGER.md.

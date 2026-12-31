@@ -2,6 +2,11 @@
 
 All notable changes to this project are recorded here.
 
+## [0.4.0] - 2026-12-31
+
+### Added
+- `docs/assets/2026-archive-movie-v3.mp4`, a punchier cut of the 2026 movie. Audrey Evans appears on camera through her own HeyGen digital twin avatar, full-frame for the intro and the ending and in a rounded picture-in-picture frame during the collage. It adds bold high-contrast titles and a light music bed with impact hits at the section changes, and keeps the narration in her voice from the previous movie. The closing card shows "Thanks for watching" and holds before the fade. The file is under 25 MB. The earlier movie is unchanged.
+
 ## [0.3.0] - 2026-12-30
 
 ### Added
