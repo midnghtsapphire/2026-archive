@@ -11,3 +11,12 @@ Append-only record of changes to this repository.
 - Added the static site in `docs/` (HTML, CSS, JavaScript, no third-party code). Checked text contrast: all text pairs at 7:1 or better.
 - Added README.md, LICENSE (MIT), CHANGELOG.md, LEDGER.md, Library/README.md, docs/.nojekyll and docs/assets/screenshot.png.
 - GitHub Pages serves `docs/` on `main`.
+
+## 2026-12-30 - Cinematic redesign
+
+- Reason: feedback on the site asked for it to be cutting edge, full of movement, eye-catching and cinematic.
+- Redesigned `docs/index.html`, `docs/styles.css` and `docs/app.js`. Same repository, same data snapshot (`docs/data/archive.json`, unchanged), same privacy rules: only public repositories are named and private work appears only in aggregate counts.
+- Added: full-screen opening title sequence ("2026" builds in, headline stats count up), gradient-mesh and canvas particle motion in the hero, four pinned season chapters with parallax background words, a contribution heatmap that fills day by day while the section is pinned, month bars that grow in, language bubbles in orbit, project cards with hover tilt, milestone reveals, and a closing "2027" shot.
+- Added GSAP 3.13.0 and ScrollTrigger in `docs/vendor/`, credited in README.md and in the site's Credits card.
+- Accessibility checks: all visible text color pairs at 7:1 or better; `prefers-reduced-motion: reduce` turns off all motion and shows final values; skip link, focus outlines and keyboard navigation kept; data tables kept, collapsed; at 390 px and 320 px wide the page does not scroll sideways.
+- Replaced `docs/assets/screenshot.png` with a screenshot of the new design.
