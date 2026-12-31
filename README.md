@@ -10,11 +10,17 @@ A personal archive of my 2026 building year, made from my GitHub activity, told 
 - my top public projects, and a list of every public project I started in 2026
 - milestones from the year
 
-The cinematic edition adds a full-screen opening title sequence where "2026" builds in and the headline stats count up, four pinned season chapters (Winter, Spring, Summer, Autumn) with parallax background words, a contribution heatmap that fills in day by day as you scroll, month bars that grow in, language bubbles in orbit, project cards that tilt toward the pointer, soft gradient-mesh and particle motion in the hero, and a closing "2027" shot.
+The collage edition adds a movie of my 2026 at the top of the page, narrated in my own voice with captions, and a full-width collage of every public repository I created or worked on in 2026, with screenshots of my live sites, the year's numbers, the contribution calendar and the milestones. Each project tile opens that project. The cinematic edition adds a full-screen opening title sequence where "2026" builds in and the headline stats count up, four pinned season chapters (Winter, Spring, Summer, Autumn) with parallax background words, a contribution heatmap that fills in day by day as you scroll, month bars that grow in, language bubbles in orbit, project cards that tilt toward the pointer, soft gradient-mesh and particle motion in the hero, and a closing "2027" shot.
 
-![Screenshot of the 2026 Archive site](docs/assets/screenshot.png)
+![Collage of my 2026 GitHub year: public repository cards, live site screenshots, totals, the contribution calendar, month bars, languages and milestones](docs/assets/collage-2026.png)
 
 This is my entry for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30).
+
+## Movie and collage
+
+- The movie (`docs/assets/2026-archive-movie.mp4`) is 1920x1080, about 65 seconds, with burned-in captions and a captions track (`docs/assets/captions.vtt`). It does not autoplay.
+- The collage layout is in `docs/data/collage.json`, and `docs/collage.js` builds it. Without JavaScript, the collage image is shown instead.
+- The collage and the movie use only public repositories. Private work is counted only in the totals.
 
 ## How it works
 
@@ -57,9 +63,11 @@ I build with AI coding assistants, and they helped write the snapshot script, th
 
 - [GSAP](https://gsap.com) 3.13.0 and its ScrollTrigger plugin, used for the scroll-driven animation. Both are free under the [GSAP Standard License](https://gsap.com/standard-license) and are included in `docs/vendor/`. The gradient mesh, particles and orbit use plain CSS and canvas.
 - Otherwise plain HTML, CSS and JavaScript, with system fonts and no trackers.
+- Narration: my own voice, made with my HeyGen voice clone. Music: generated for this movie.
 - Data from GitHub (contribution calendar and public repository metadata).
 - The snapshot script uses the [GitHub CLI](https://github.com/cli/cli) (MIT license) and the Python standard library.
 
 ## License
 
 [MIT](LICENSE) © 2026 Audrey Evans
+

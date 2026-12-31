@@ -2,6 +2,18 @@
 
 All notable changes to this project are recorded here.
 
+## [0.3.0] - 2026-12-30
+
+### Added
+- A movie of my 2026 at the top of the page: 1920x1080, about 65 seconds, narrated in my own voice, with burned-in captions, a captions track, a poster frame and play controls. It does not autoplay. The closing 2027 card stays on screen for about 3.8 seconds after it finishes appearing, while the music fades out.
+- A full-width collage right after the movie: every public repository I created or worked on in 2026, screenshots of my live sites, stat tiles, the contribution calendar, month bars, languages and milestones. Tiles fly in with a stagger and drift slowly; project tiles open the repository or live site. A list of the projects in the collage is available below it.
+- `docs/collage.js`, `docs/data/collage.json`, collage tile images, `docs/assets/collage-2026.png`, `docs/assets/collage-2026.webp`, `docs/assets/movie-poster.jpg` and `docs/assets/captions.vtt`.
+- Movie and Collage links in the chapter navigation.
+
+### Changed
+- The repository screenshot is now the 2026 collage.
+- With reduced motion, the collage is shown still.
+
 ## [0.2.0] - 2026-12-30
 
 ### Changed

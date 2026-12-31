@@ -33,6 +33,8 @@
       <ul class="hero-stats" id="hero-stats" aria-label="Headline numbers for 2026"></ul>
       <nav aria-label="Chapters">
         <ul class="nav-list">
+          <li><a href="#movie">Movie</a></li>
+          <li><a href="#collage">Collage</a></li>
           <li><a href="#seasons">Seasons</a></li>
           <li><a href="#timeline">Timeline</a></li>
           <li><a href="#months">Months</a></li>
@@ -46,6 +48,43 @@
       <p class="scroll-cue" aria-hidden="true"><span></span>Scroll</p>
     </div>
   </header>
+
+
+  <section id="movie" class="movie-section" aria-labelledby="movie-h">
+    <div class="wrap section-head">
+      <p class="eyebrow">The movie</p>
+      <h2 id="movie-h">My 2026, the movie</h2>
+      <p>About a minute through the collage of my GitHub year, narrated in my own voice, with captions. Press play when you are ready; nothing plays on its own.</p>
+    </div>
+    <div class="wrap">
+      <video id="movie-player" class="movie-player" controls preload="none" playsinline poster="assets/movie-poster.jpg" aria-describedby="movie-desc">
+        <source src="assets/2026-archive-movie.mp4" type="video/mp4">
+        <track kind="captions" src="assets/captions.vtt" srclang="en" label="English captions" default>
+        Your browser cannot play this video. <a href="assets/2026-archive-movie.mp4">Download the movie</a>.
+      </video>
+      <p id="movie-desc" class="movie-desc">The movie opens on a 2026 title card, then the collage of my public projects assembles. The camera moves through winter, spring, summer and fall, the totals count up, and it ends on 2027. <a href="assets/captions.vtt">Read the captions</a>.</p>
+    </div>
+  </section>
+
+  <section id="collage" class="collage-section" aria-labelledby="collage-h">
+    <div class="wrap section-head">
+      <p class="eyebrow">The collage</p>
+      <h2 id="collage-h">Everything I built, side by side</h2>
+      <p>Every public repository I created or worked on in 2026, with screenshots of my live sites, the year's numbers, the contribution calendar and the milestones. Choose a tile to open that project.</p>
+    </div>
+    <div class="collage-scroll" id="collage-scroll" tabindex="0" role="region" aria-label="Collage of my 2026 projects. On small screens, scroll sideways to see all of it.">
+      <div class="collage" id="collage-board">
+        <img class="collage-fallback" src="assets/collage-2026.webp" width="2400" height="1696" alt="Collage of my 2026 GitHub year: public repository cards, live site screenshots, totals, the contribution calendar, month bars, languages and milestones.">
+      </div>
+    </div>
+    <p class="wrap collage-hint" aria-hidden="true">Swipe sideways to explore the collage.</p>
+    <div class="wrap">
+      <details>
+        <summary>List of the projects in the collage</summary>
+        <ul id="collage-list" class="collage-list"></ul>
+      </details>
+    </div>
+  </section>
 
   <main id="main">
     <noscript><p class="notice wrap">This archive needs JavaScript to show its charts. The same numbers are in <a href="data/archive.json">data/archive.json</a>.</p></noscript>
@@ -195,7 +234,7 @@
           </article>
           <article>
             <h3>Credits</h3>
-            <p>Scroll animation uses <a href="https://gsap.com">GSAP</a> and its ScrollTrigger plugin (free under the GSAP Standard License), included in this repository. Everything else is plain HTML, CSS and JavaScript with system fonts and no trackers. The data comes from GitHub. The snapshot script uses the GitHub CLI (<a href="https://github.com/cli/cli">cli/cli</a>, MIT license) and the Python standard library. Code is MIT licensed.</p>
+            <p>The movie is narrated in my own voice, made with my HeyGen voice clone, and the music was generated for this movie. The collage uses public repository preview images and screenshots of my own public sites. Scroll animation uses <a href="https://gsap.com">GSAP</a> and its ScrollTrigger plugin (free under the GSAP Standard License), included in this repository. Everything else is plain HTML, CSS and JavaScript with system fonts and no trackers. The data comes from GitHub. The snapshot script uses the GitHub CLI (<a href="https://github.com/cli/cli">cli/cli</a>, MIT license) and the Python standard library. Code is MIT licensed.</p>
           </article>
         </div>
       </div>
@@ -210,5 +249,6 @@
   <script src="vendor/gsap.min.js" defer></script>
   <script src="vendor/ScrollTrigger.min.js" defer></script>
   <script src="app.js" defer></script>
+  <script src="collage.js" defer></script>
 </body>
 </html>

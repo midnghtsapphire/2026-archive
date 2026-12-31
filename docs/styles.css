@@ -236,3 +236,36 @@ td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .cell.pending { opacity: 1; transform: none; }
 }
+
+/* ---------- Movie ---------- */
+.movie-section { padding: 4rem 0 2rem; background: #fff; }
+.movie-player { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #fff; border: 4px solid var(--ink, #111827); border-radius: 18px; box-shadow: 0 18px 40px rgba(15, 23, 42, .18); }
+.movie-player:focus-visible { outline: 4px solid #0b3d91; outline-offset: 4px; }
+.movie-desc { margin-top: 1rem; max-width: 60rem; }
+
+/* ---------- Collage ---------- */
+.collage-section { padding: 3rem 0 3rem; background: #fafafc; overflow: clip; }
+.collage-scroll { width: 100%; overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
+.collage-scroll:focus-visible { outline: 4px solid #0b3d91; outline-offset: -4px; }
+.collage { position: relative; width: 100%; aspect-ratio: 5590 / 3950; background: #fafafc; }
+.collage-fallback { position: absolute; inset: 0; width: 100%; height: 100%; }
+.collage.is-built .collage-fallback { visibility: hidden; }
+.collage-tile { position: absolute; display: block; border-radius: 6px; text-decoration: none; will-change: transform; }
+.collage-tile img { display: block; width: 100%; height: 100%; object-fit: fill; }
+.collage-tile .tile-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+a.collage-tile:hover { z-index: 5; }
+a.collage-tile:hover img, a.collage-tile:focus-visible img { filter: brightness(1.03); }
+a.collage-tile:focus-visible { outline: 5px solid #0b3d91; outline-offset: 3px; z-index: 6; box-shadow: 0 0 0 9px #fff; }
+.motion a.collage-tile:hover { transform: translateY(-4px) scale(1.04); transition: transform .25s ease; z-index: 5; }
+.collage-hint { display: none; margin-top: .6rem; font-weight: 700; }
+.collage-list { columns: 3; padding-left: 1.2rem; }
+.collage-list li { break-inside: avoid; }
+@media (max-width: 900px) {
+  .collage { width: 1100px; }
+  .collage-hint { display: block; }
+  .collage-list { columns: 2; }
+}
+@media (max-width: 520px) { .collage-list { columns: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .collage-tile { will-change: auto; transform: none !important; }
+}

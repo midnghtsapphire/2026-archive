@@ -20,3 +20,16 @@ Append-only record of changes to this repository.
 - Added GSAP 3.13.0 and ScrollTrigger in `docs/vendor/`, credited in README.md and in the site's Credits card.
 - Accessibility checks: all visible text color pairs at 7:1 or better; `prefers-reduced-motion: reduce` turns off all motion and shows final values; skip link, focus outlines and keyboard navigation kept; data tables kept, collapsed; at 390 px and 320 px wide the page does not scroll sideways.
 - Replaced `docs/assets/screenshot.png` with a screenshot of the new design.
+
+## 2026-12-30 - Collage and movie
+
+- Reason: feedback asked for a collage of everything from my GitHub year, and then for it to be a movie.
+- Added a movie section at the top of the page, right after the opening title: `docs/assets/2026-archive-movie.mp4` (1920x1080, about 65 seconds, under 25 MB), with a poster frame, play controls, burned-in captions and an English captions track (`docs/assets/captions.vtt`). No autoplay.
+- The movie: title card, the collage assembling tile by tile, camera pushes and pans across the collage, Winter, Spring, Summer and Fall chapters, stat counters, live site previews flying by, and a closing 2027 card.
+- Narration is my own voice, made with my HeyGen voice clone. The music was generated for this movie.
+- Added a full-width collage section after the movie, built from `docs/data/collage.json` by `docs/collage.js`: 221 public repository preview cards, 13 screenshots of my live sites, stat tiles, the contribution calendar, month bars, languages, milestones and small decorative tiles. Project tiles are links. Tiles fly in with a stagger, then drift slowly, with parallax on scroll. With reduced motion the collage is still. On small screens the collage scrolls sideways inside its own area, and the page itself does not.
+- Privacy: only public repositories are shown or named. Private work appears only in the aggregate totals. No bot names.
+- Replaced `docs/assets/screenshot.png` with the collage and added `docs/assets/collage-2026.png` (2400 px wide).
+- Updated README credits.
+- Ending hold: the last narration line, "The next chapter is 2027.", finishes at about 57 seconds. The 2027 end card then finishes appearing and stays on screen for about 3.8 seconds while the music fades out, and the movie ends at about 65 seconds.
+- Narration check: the short script is 15 short lines, one idea per line. Each line in the movie was matched back to the HeyGen recording, and each line ends in silence before the next line starts.
