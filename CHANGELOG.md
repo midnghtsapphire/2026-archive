@@ -36,3 +36,7 @@ All notable changes to this project are recorded here.
 - Static 2026 archive site in `docs/`: overview stats, contribution timeline with daily tables, month-by-month chart and table, languages, top public projects, full list of public projects started in 2026, milestones, and notes on data, privacy, AI help and credits.
 - `scripts/build_snapshot.py`, which builds `docs/data/archive.json` from 2026 GitHub activity using only public repository names and aggregate counts.
 - README, MIT license, ledger, Library folder and site screenshot.
+
+## 2026-12-31 (2026 movie v4)
+
+- Added docs/assets/2026-archive-movie-v4.mp4. It keeps the v3 narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the collage. The ending card "2027 / The next chapter" with "Thanks for watching" stays fully visible for several seconds after the last spoken line, then fades. Earlier movies are unchanged.

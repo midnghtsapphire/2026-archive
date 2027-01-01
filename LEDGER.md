@@ -41,3 +41,11 @@ Append-only record of changes to this repository.
 - How: Used one HeyGen avatar video of her digital twin, lip-synced to the movie narration, with an energetic gesture setting. Placed her full-frame beside a large title for the intro and the ending, and in a rounded picture-in-picture frame during the collage. Added a light music bed with impact hits at the section changes, and kept the previous narration and timing. The ending card reads "2027 / The next chapter" with "Thanks for watching" and holds before the fade. Compressed the finished cut so it stays under 25 MB. The earlier movie file is unchanged.
 - Verified: Full decode succeeded. The audio waveform matches the previous movie (correlation about 0.995). The last narration line finishes near 57 seconds, and the picture stays up until the fade in the final second, so the ending holds for several seconds. Checked the intro and ending frames: titles and "Thanks for watching" are fully visible.
 - Files: docs/assets/2026-archive-movie-v3.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 17:16 MT - 2026 movie v4
+
+- What: Added docs/assets/2026-archive-movie-v4.mp4 (64.77 seconds, 1920x1080).
+- Why: Audrey Evans chose her original HeyGen look "Audrey with pastel hair podcasting" as the presenter.
+- How: Generated one HeyGen video of that original photo look, lip-synced to the movie narration audio in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
+- Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition matched the v3 narration, ending with "The next chapter is 2027" near 56.8 seconds. The ending card, including "Thanks for watching", stays visible until about 63.5 seconds, then fades.
+- Files: docs/assets/2026-archive-movie-v4.mp4, CHANGELOG.md, LEDGER.md.
