@@ -49,3 +49,11 @@ Append-only record of changes to this repository.
 - How: Generated one HeyGen video of that original photo look, lip-synced to the movie narration audio in her voice clone. Rebuilt the v3 layout with that presenter and kept the v3 audio track unchanged.
 - Verified: Full decode succeeded. The audio stream is identical to the v3 audio stream. Speech recognition matched the v3 narration, ending with "The next chapter is 2027" near 56.8 seconds. The ending card, including "Thanks for watching", stays visible until about 63.5 seconds, then fades.
 - Files: docs/assets/2026-archive-movie-v4.mp4, CHANGELOG.md, LEDGER.md.
+
+## 2026-12-31 20:20 MT - 2026 movie v5
+
+- What: Added docs/assets/2026-archive-movie-v5.mp4 (37.88 seconds, 1920x1080).
+- Why: Audrey Evans approved the HeyGen look "Audrey podcasting - slim, healthy teeth" for the contest videos.
+- How: Generated one HeyGen video of that look on Avatar 6 Pro, lip-synced to the movie narration audio in her voice clone. Rebuilt the v4 layout with that presenter, then shortened each section join, with 40 ms audio crossfades and short dissolves. The visuals were cut on the same timeline.
+- Verified: Full decode succeeded. Speech recognition matched the narration, ending with "The next chapter is 2027". The ending card, including "Thanks for watching", stays visible for more than 3 seconds before the fade.
+- Files: docs/assets/2026-archive-movie-v5.mp4, CHANGELOG.md, LEDGER.md.

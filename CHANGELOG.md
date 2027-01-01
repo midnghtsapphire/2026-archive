@@ -40,3 +40,7 @@ All notable changes to this project are recorded here.
 ## 2026-12-31 (2026 movie v4)
 
 - Added docs/assets/2026-archive-movie-v4.mp4. It keeps the v3 narration, music and timing, and shows Audrey Evans on camera with her original HeyGen look "Audrey with pastel hair podcasting", full-frame for the intro and the ending and in a picture-in-picture frame during the collage. The ending card "2027 / The next chapter" with "Thanks for watching" stays fully visible for several seconds after the last spoken line, then fades. Earlier movies are unchanged.
+
+## 2026-12-31 (2026 movie v5)
+
+- Added docs/assets/2026-archive-movie-v5.mp4. It shows Audrey Evans on camera with her HeyGen look "Audrey podcasting - slim, healthy teeth", full-frame for the intro and the ending and in a picture-in-picture frame during the collage. The narration stays in her voice clone. Section joins are tightened to short gaps with 40 ms audio crossfades and short visual dissolves, and the visuals follow the shorter timing. The ending card "2027 / The next chapter" with "Thanks for watching" stays fully visible for several seconds after the last spoken line, then fades. Earlier movies are unchanged.
